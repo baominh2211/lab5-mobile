@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.FitnessTrackerQuest" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/blossom_primary</item>
+        <item name="colorOnPrimary">@color/blossom_on_primary</item>
+        <item name="colorSecondary">@color/blossom_lavender</item>
+        <item name="colorOnSecondary">@color/blossom_on_primary</item>
+        <item name="colorSurface">@color/blossom_card</item>
+        <item name="colorOnSurface">@color/blossom_text</item>
+        <item name="android:colorBackground">@color/blossom_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/blossom_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+    </style>
+</resources>

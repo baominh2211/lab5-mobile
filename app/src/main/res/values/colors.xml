@@ -1,0 +1,25 @@
+<resources>
+    <!-- ===== Modern feminine "Blossom" palette ===== -->
+    <color name="blossom_primary">#E84A8A</color>        <!-- vivid rose -->
+    <color name="blossom_primary_dark">#C2185B</color>   <!-- deep rose -->
+    <color name="blossom_lavender">#B388EB</color>       <!-- soft lavender -->
+    <color name="blossom_peach">#FFB5C2</color>          <!-- blush peach -->
+    <color name="blossom_bg">#FFF6FB</color>             <!-- airy blush background -->
+    <color name="blossom_card">#FFFFFF</color>           <!-- clean white card -->
+    <color name="blossom_card_tint">#FCEEF5</color>      <!-- subtle pink tint -->
+    <color name="blossom_text">#3D2438</color>           <!-- deep plum text -->
+    <color name="blossom_text_muted">#9C7B92</color>     <!-- muted mauve text -->
+    <color name="blossom_accent">#D6336C</color>         <!-- rose accent -->
+    <color name="blossom_success">#5BBF8B</color>        <!-- mint success -->
+    <color name="blossom_on_primary">#FFFFFF</color>
+    <color name="blossom_track">#F4DCE8</color>          <!-- soft progress track -->
+    <color name="blossom_frost">#66FFFFFF</color>        <!-- frosted white overlay -->
+
+    <!-- ===== Backwards-compatible keys (kept so existing references still resolve) ===== -->
+    <color name="quest_purple">#E84A8A</color>
+    <color name="quest_gold">#D6336C</color>
+    <color name="quest_bg">#FFF6FB</color>
+    <color name="quest_card">#FFFFFF</color>
+    <color name="quest_success">#5BBF8B</color>
+    <color name="quest_text">#3D2438</color>
+</resources>
